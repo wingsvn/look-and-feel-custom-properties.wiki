@@ -1,5 +1,5 @@
 # analyseren
-Ik heb de opdracht gelezen en de bijbehorende artikel doorgenomen. Ik heb eerst terug gekeken naar de living styleguide en hierbij gelet op waar ik custom properties op zou kunnen toepassen. Ik heb voor het element button gekozen, omdat je hier een vaste styling aangehecht kan worden.
+Ik heb de opdracht gelezen en de bijbehorende artikel doorgenomen. Ik heb eerst terug gekeken naar de living styleguide en hierbij gelet op waar ik custom properties op zou kunnen toepassen. Ik heb voor het element button gekozen, omdat je hier een vaste styling aan gekoppeld kan worden.
 
 # ontwerpen
 Ik wilde toch een beetje ook iets nieuws maken, dus ik heb er een ontwerp om de button heen gemaakt. Namelijk een lidmaatschap overzicht, met als button dat je lid kan worden. In het ontwerp komen niet alleen een vaste styling van de buttons voor maar ook het vaste kleuren palet van OBA. Hier kan ik goed de custom properties op toepassen.
