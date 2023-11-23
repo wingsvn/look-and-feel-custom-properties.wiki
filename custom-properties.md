@@ -2,9 +2,8 @@
 Ik heb de opdracht gelezen en de bijbehorende artikel doorgenomen. Ik heb eerst terug gekeken naar de living styleguide en hierbij gelet op waar ik custom properties op zou kunnen toepassen. Ik heb voor het element button gekozen, omdat je hier een vaste styling aan gekoppeld kan worden.
 
 # ontwerpen
-Ik wilde toch een beetje ook iets nieuws maken, dus ik heb er een ontwerp om de button heen gemaakt. Namelijk een lidmaatschap overzicht, met als button dat je lid kan worden. In het ontwerp komen niet alleen een vaste styling van de buttons voor maar ook het vaste kleuren palet van OBA. Hier kan ik goed de custom properties op toepassen.
 
-
+Ik wilde het toch een twist geven en heb er dus voor gekozen om iets te maken buiten de living styleguide. Wel ben ik bij OBA gebleven met het design. Ik heb een ontwerp om de button heen gemaakt. Namelijk een lidmaatschap overzicht, met als button dat je lid kan worden. Dit is van nagebootst van een al bestaand design binnen de OBA-website. In het ontwerp komen niet alleen een vaste styling van de buttons voor maar ook het vaste kleuren palet van OBA. Hier kan ik goed de custom properties op toepassen.
 
 <img width="200" alt="image" src="https://github.com/wingsvn/look-and-feel-custom-properties/assets/144009709/248b0ea6-a178-4a79-b2bb-520d2bc5a10e">
 
