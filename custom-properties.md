@@ -48,7 +48,7 @@ Het ontwerp bestaat uit 3 containers, oftewel lidmaatschappen , met 2 verschille
 
 ## css structuur
 
-Als laatst ben ik nog een keer door mijn code heen gegaan om te kijken naar de structuur van mijn code. Dit houdt in: Geen dubbele code, maar zoveel mogelijk DRY en met shortcuts. Een duidelijke naamgeving, simpele namen die goed te refereren zijn naar elkaar. Code op juiste volgorde zoals die in html staan. Genoeg en consistente ademruimte.
+Als laatst ben ik nog een keer door mijn code heen gegaan om te kijken naar de structuur van mijn code. Dit houdt in: Geen dubbele code, maar zoveel mogelijk DRY en met shortcuts. Een duidelijke naamgeving, simpele namen die goed te refereren zijn naar elkaar. Code op juiste volgorde zoals die in html staan. Genoeg en consistente ademruimte. Dit allemaal zodat het niet alleen overzichtelijker is voor mezelf maar ook voor iemand die mijn code moet gebruiken.
 
 ```
 css
